@@ -1,0 +1,46 @@
+AMBIENTE VIRTUAL:
+Entrar:
+source venv/bin/activate
+Sair:
+deactivate
+
+GITHUB:
+COMMIT:
+git add .
+git commit -m “descrição do commit”
+git push
+
+CRIAR BRANCH:
+git checkout main
+git pull origin main
+git checkout -b “nome_da_branch”
+git branch
+git push -u origin “nome_da_branch”
+
+MERGE:
+git checkout main
+git pull origin main
+git merge “nome_nova_versao”
+git push origin main
+
+EXCLUIR BRANCH:
+git checkout main
+git branch -d “nome_da_branch_excluir”
+git push origin - -delete “nome_da_branch_excluir”
+git fetch - -prune
+
+CRIAR NOVO REPOSITÓRIO:
+cd ~/Documentos/GitHub
+mkdir nome_do_projeto
+cd nome_do_projeto
+git init
+touch README.md
+touch .gitignore
+git add .
+git commit -m "feat: initial project setup"
+Criar o repositório pelo navegador - Github
+Copiar a URL do repositório
+git remote add origin URL_DO_REPOSITORIO
+git branch -M main
+git push -u origin main
+

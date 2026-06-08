@@ -1,0 +1,43 @@
+ls - para listar conteúdo de um diretório
+rm - apagar objetos (MUITO CUIDADO)
+cat - abrir arquivo no terminal
+ps aux - listar processos em execução (estático)
+top - listar processos em tempo real (Minimalista)
+htop - listar processos em tempo real (monitor interativo)
+free -h - monitoramento de memória
+df -h - monitoramento de disco
+uptime - monitoramento de uso do PC
+grep - buscar texto
+echo - inserir no arquivo
+touch - criar arquivo
+lsblk - discos, partições e estrutura hierárquica
+cat /proc/cpuinfo - informações da CPU
+lsblk - mostra discos, partições, montagem
+ls / - exibir diretorios da raiz
+instalar programas - sudo apt install nome-do-pacote
+remover programas - sudo apt remove nome-do-pacote
+remover completamente - sudo apt purge  nome-do-pacote
+remover dependencias inuteis - sudo apt autoremove
+sequencia classica de atualização segura no linux - sudo apt update / sudo apt upgrade / sudo apt autoremove
+systemd-analyze - tempo de boot
+ip addr - listar interfaces de rede
+hostname -I - var ip rapidamente
+sudo fdisk -l - detalhes completos de discos, partições, tamanhos e tipos
+find ~/Documentos -name '*.pdf' - buscar arquivo por nome
+locate - encontrar arquivos de maneira mais rapida
+grep -r 'palavra-chave' . - buscar recursivamente
+PROJETOS SSH:
+ls -la ~/.ssh - verificar chaves SSH criadas
+cat ~/.ssh/'chave' - visualizar chave ssh
+git remote -v - verificar origem remota do projeto HTTPS ou SSH
+git remote set-url origin git@github.com:alexpereira82log-ui/meu-projeto.git - converter um projeto para SSH
+bootctl status - descobrir bootloader
+sudo efibootmgr - ver entradas de boot
+ip a - dados de loopback, wi-fi e ethernet
+hostname -I - ver ip atual
+curl ifconfig.me - ver ip público
+nmcli connection show - ver conexões
+udisksctl unmount -b /dev/sda1 - desmontar dispositivo movel (sda1 como exemplo)
+udisksctl power-off -b /dev/sda - concluir desmontagem do pendrive
+sudo ncdu / - verificar ocupacao detalhada do ssd
+

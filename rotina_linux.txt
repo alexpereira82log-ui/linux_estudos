@@ -1,0 +1,22 @@
+Rotina Linux:
+1- verificar espaço em disco (/ % uso):
+df -h
+
+2- verificar processos em andamento:
+btop
+
+3- alias para verificação e atualizações:
+manutencao
+obs.: essa etapa deve ser executada semanalmente.
+
+4- verificar snapshots / espaço timeshift:
+sudo timeshift --list
+4.1- criar um novo snapshot:
+sudo timeshift --create --comments "Antes atualização sistema"
+
+5- verificar atualizações disponíveis:
+sudo apt update
+
+6- verificar erros recentes:
+journalctl -p err -n 10
+
